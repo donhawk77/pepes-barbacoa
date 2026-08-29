@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pepe's Barbacoa - San Antonio's best traditional slow-cooked barbacoa, handmade tortillas, and fresh holiday tamales. Order for takeout or book our catering services.">
+  <title>Pepe's Barbacoa | San Antonio's Best Traditional Barbacoa & Catering</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- LCP Background Image Preload -->
+  <link rel="preload" as="image" href="assets/hero-bg.webp" fetchpriority="high" type="image/webp">
+  
+  <!-- Structured Local SEO Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Pepe's Barbacoa",
+    "image": [
+      "assets/logo.webp",
+      "assets/barbacoa-platter.webp"
+    ],
+    "priceRange": "$",
+    "servesCuisine": "Mexican, Barbacoa, Tex-Mex",
+    "menu": "http://localhost:8080/#menu",
+    "acceptsReservations": "false",
+    "department": [
+      {
+        "@type": "Restaurant",
+        "name": "Pepe's Barbacoa - South Presa",
+        "telephone": "+1-210-533-6233",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "3818 S. Presa St",
+          "addressLocality": "San Antonio",
+          "addressRegion": "TX",
+          "postalCode": "78210",
+          "addressCountry": "US"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Saturday", "Sunday"],
+            "opens": "07:00",
+            "closes": "13:00"
+          }
+        ]
+      },
+      {
+        "@type": "Restaurant",
+        "name": "Pepe's Barbacoa #4 - Bandera Road",
+        "telephone": "+1-210-433-2822",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1727 Bandera Rd",
+          "addressLocality": "San Antonio",
+          "addressRegion": "TX",
+          "postalCode": "78228",
+          "addressCountry": "US"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Saturday", "Sunday"],
+            "opens": "07:00",
+            "closes": "13:00"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#" class="logo-wrapper" aria-label="Pepe's Barbacoa Home">
+        <img src="assets/logo.webp" alt="Pepe's Barbacoa Logo" class="brand-logo" width="125" height="125" fetchpriority="high">
+        <span class="speech-bubble" aria-live="polite">
+          <span class="speech-bubble-text">Cash Only!</span>
+        </span>
+      </a>
+      
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger"></span>
+      </button>
+      
+      <nav id="main-nav" class="nav-menu">
+        <ul>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#locations">Locations & Hours</a></li>
+          <li><a href="#catering">Catering</a></li>
+          <li><a href="#menu" class="btn btn-primary-nav">View Menu</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content-container">
+      <div class="hero-content">
+        <span class="hero-tagline">Since 1989</span>
+        <h1>San Antonio’s Weekend Tradition</h1>
+        <p class="hero-subtext">Authentic, slow-cooked cheek meat barbacoa, made-to-order flour tortillas, and fresh tamales. Served early every Saturday and Sunday.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+          <a href="#catering" class="btn btn-secondary">Catering Inquiries</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Alert Banner -->
+  <div class="alerts-banner" aria-label="Important notices">
+    <div class="alerts-container">
+      <div class="alert-item">
+        <svg class="alert-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="currentColor"/>
+        </svg>
+        <span class="alert-text"><strong>Weekend Only:</strong> We open Saturday & Sunday mornings. We sell out early—arrive early!</span>
+      </div>
+      <div class="alert-item">
+        <svg class="alert-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 1.21-1.04 1.93-2.7 1.93-1.93 0-2.69-.93-2.77-2.23H6.3c.08 1.93 1.4 3.29 3.5 3.71V21h3v-2.15c2-.37 3.5-1.5 3.5-3.51 0-2.82-2.26-3.84-4.5-4.44z" fill="currentColor"/>
+        </svg>
+        <span class="alert-text"><strong>Cash Only:</strong> Please plan ahead, we are a cash-only local operation!</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Our Story Section -->
+  <section class="about-section" id="about">
+    <div class="about-container">
+      <div class="about-grid">
+        <div class="about-text-content">
+          <h2 class="section-title">Our Story & Tradition</h2>
+          <p class="section-subtitle">Real slow-roasted meat. Handmade tradition.</p>
+          <p>For decades, Pepe's Barbacoa has been a cornerstone of San Antonio's weekend ritual. Every Friday night, we begin the painstaking process of slow-cooking our meats over low temperatures to lock in maximum moisture, rendering it so tender it falls apart at the touch of a fork.</p>
+          <p>We believe in keeping things simple and authentic: no shortcuts, no rushed ovens. Just pure, traditional barbacoa, homemade salsa, and fresh tortillas pressed right in our kitchens. It is why our regulars stand in line early every Saturday and Sunday morning.</p>
+        </div>
+        <div class="about-visual-content">
+          <div class="platter-card">
+            <img src="assets/barbacoa-platter.webp" alt="Traditional Barbacoa Platter close-up" class="platter-image" loading="lazy" width="500" height="375">
+            <div class="platter-caption">
+              <h3>Traditional Platter</h3>
+              <p>All-meat barbacoa garnished with cilantro, lime, and house-made salsa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Menu Section -->
+  <section class="menu-section" id="menu">
+    <div class="menu-container">
+      <div class="center-header">
+        <h2 class="section-title">The Menu</h2>
+        <p class="section-subtitle">Fresh, simple, and packed with flavor.</p>
+      </div>
+
+      <!-- Menu Category Tabs -->
+      <div class="menu-tabs-wrapper">
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab-btn active" role="tab" aria-selected="true" aria-controls="menu-grid" id="tab-all" data-filter="all">All Items</button>
+          <button class="menu-tab-btn" role="tab" aria-selected="false" aria-controls="menu-grid" id="tab-barbacoa" data-filter="barbacoa">Barbacoa</button>
+          <button class="menu-tab-btn" role="tab" aria-selected="false" aria-controls="menu-grid" id="tab-specials" data-filter="specials">Specials</button>
+          <button class="menu-tab-btn" role="tab" aria-selected="false" aria-controls="menu-grid" id="tab-sides" data-filter="sides">Sides & Extras</button>
+        </div>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menu-grid" role="region" aria-live="polite">
+        
+        <!-- Item 1: All Meat Barbacoa -->
+        <div class="menu-card" data-category="barbacoa">
+          <div class="menu-card-header">
+            <h3>All-Meat Barbacoa</h3>
+            <span class="menu-item-price">$22.11 / lb</span>
+          </div>
+          <p class="menu-item-description">Extra lean, tender shredded beef cheek meat with all fat trimmed. Slow-cooked overnight for ultimate moisture and flavor.</p>
+          <div class="menu-card-footer">
+            <span class="menu-item-badge">By the Pound</span>
+            <span class="menu-item-half-price">Half Pound: $10.23</span>
+          </div>
+        </div>
+
+        <!-- Item 2: Regular Barbacoa -->
+        <div class="menu-card" data-category="barbacoa">
+          <div class="menu-card-header">
+            <h3>Regular Barbacoa</h3>
+            <span class="menu-item-price">$18.99 / lb</span>
+          </div>
+          <p class="menu-item-description">Traditional style barbacoa cooked in its own juices. Super rich, flavorful, and incredibly juicy. The San Antonio classic.</p>
+          <div class="menu-card-footer">
+            <span class="menu-item-badge">By the Pound</span>
+            <span class="menu-item-half-price">Half Pound: $9.50</span>
+          </div>
+        </div>
+
+        <!-- Item 3: Weekend Family Special -->
+        <div class="menu-card featured-card" data-category="specials">
+          <div class="featured-ribbon">Best Value</div>
+          <div class="menu-card-header">
+            <h3>The Sunday Family Special</h3>
+            <span class="menu-item-price">$29.12</span>
+          </div>
+          <p class="menu-item-description">The ultimate weekend breakfast package: 1 lb of our signature Barbacoa, 10 warm handmade tortillas (flour or corn), fresh house-made salsa (red or green), and a ice-cold 2-liter Big Red soda.</p>
+          <div class="menu-card-footer">
+            <span class="menu-item-badge special-badge">Feeds 3-4 People</span>
+          </div>
+        </div>
+
+        <!-- Item 4: Handmade Flour Tortillas -->
+        <div class="menu-card" data-category="sides">
+          <div class="menu-card-header">
+            <h3>Handmade Flour Tortillas</h3>
+            <span class="menu-item-price">$3.84</span>
+          </div>
+          <p class="menu-item-description">Fresh, warm flour tortillas rolled out and pressed on the grill. The perfect soft wrapping for your barbacoa tacos.</p>
+          <div class="menu-card-footer">
+            <span class="menu-item-badge">10-pack</span>
+          </div>
+        </div>
+
+        <!-- Item 5: Corn Tortillas -->
+        <div class="menu-card" data-category="sides">
+          <div class="menu-card-header">
+            <h3>Traditional Corn Tortillas</h3>
+            <span class="menu-item-price">$2.24</span>
+          </div>
+          <p class="menu-item-description">Authentic stone-ground corn tortillas pressed fresh daily. Naturally gluten-free and perfectly toasted.</p>
+          <div class="menu-card-footer">
+            <span class="menu-item-badge">10-pack</span>
+          </div>
+        </div>
+
+        <!-- Item 6: Pork or Chicken Tamales -->
+        <div class="menu-card" data-category="sides">
+          <div class="menu-card-header">
+            <h3>Handmade Tamales</h3>
+            <span class="menu-item-price">$14.00</span>
+          </div>
+          <p class="menu-item-description">Traditional seasoned pork or shredded chicken tamales wrapped in corn husks. Extremely popular for holidays and gatherings.</p>
+          <div class="menu-card-footer">
+            <span class="menu-item-badge">By the Dozen</span>
+          </div>
+        </div>
+
+        <!-- Item 7: Chicharrones -->
+        <div class="menu-card" data-category="sides">
+          <div class="menu-card-header">
+            <h3>Chicharrones</h3>
+            <span class="menu-item-price">$3.90</span>
+          </div>
+          <p class="menu-item-description">Crispy, crunchy seasoned pork rinds fried fresh. Adds a perfect crunch alongside your barbacoa tacos.</p>
+          <div class="menu-card-footer">
+            <span class="menu-item-badge">Per Bag</span>
+          </div>
+        </div>
+
+        <!-- Item 8: Extra Salsa & Pico -->
+        <div class="menu-card" data-category="sides">
+          <div class="menu-card-header">
+            <h3>Extra House Salsa & Pico</h3>
+            <span class="menu-item-price">$1.28</span>
+          </div>
+          <p class="menu-item-description">Additional cups of our fiery roasted red salsa, fresh green jalapeno salsa, or chunky pico de gallo.</p>
+          <div class="menu-card-footer">
+            <span class="menu-item-badge">4 oz cup</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Locations & Hours Section -->
+  <section class="locations-section" id="locations">
+    <div class="locations-container">
+      <div class="center-header">
+        <h2 class="section-title">Locations & Hours</h2>
+        <p class="section-subtitle font-light">Find your nearest Pepe's and call ahead to reserve your order.</p>
+      </div>
+
+      <div class="locations-grid">
+        
+        <!-- Location 1: S Presa -->
+        <div class="location-card">
+          <div class="location-card-content">
+            <h3>South Presa St.</h3>
+            
+            <div class="info-group">
+              <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/></svg>
+              <div>
+                <p class="info-label">Address</p>
+                <a href="https://maps.google.com/?q=3818+S+Presa+St+San+Antonio+TX+78210" target="_blank" rel="noopener" class="map-link">3818 S. Presa St, San Antonio, TX 78210</a>
+              </div>
+            </div>
+            
+            <div class="info-group">
+              <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57-.35-.11-.74-.03-1.02.24l-2.2 2.2c-2.83-1.44-5.15-3.75-6.59-6.58l2.2-2.21c.28-.27.36-.66.25-1.01C8.7 6.45 8.5 5.25 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z" fill="currentColor"/></svg>
+              <div>
+                <p class="info-label">Phone (Call Ahead)</p>
+                <a href="tel:2105336233" class="phone-link">(210) 533-6233</a>
+              </div>
+            </div>
+
+            <div class="info-group">
+              <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" fill="currentColor"/></svg>
+              <div>
+                <p class="info-label">Hours</p>
+                <p class="hours-text"><strong>Saturday & Sunday:</strong> 7:00 AM – 1:00 PM <br><span class="hours-alert">(Or until we sell out!)</span></p>
+                <p class="hours-text"><strong>Mon – Fri:</strong> Closed</p>
+              </div>
+            </div>
+          </div>
+          <div class="location-map">
+            <iframe 
+              title="Map to Pepe's Barbacoa South Presa"
+              src="https://maps.google.com/maps?q=3818%20S%20Presa%20St,%20San%20Antonio,%20TX%2078210&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+              loading="lazy" 
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Location 2: Bandera Rd -->
+        <div class="location-card">
+          <div class="location-card-content">
+            <h3>Bandera Road (Pepe's #4)</h3>
+            
+            <div class="info-group">
+              <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/></svg>
+              <div>
+                <p class="info-label">Address</p>
+                <a href="https://maps.google.com/?q=1727+Bandera+Rd+San+Antonio+TX+78228" target="_blank" rel="noopener" class="map-link">1727 Bandera Rd, San Antonio, TX 78228</a>
+              </div>
+            </div>
+            
+            <div class="info-group">
+              <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57-.35-.11-.74-.03-1.02.24l-2.2 2.2c-2.83-1.44-5.15-3.75-6.59-6.58l2.2-2.21c.28-.27.36-.66.25-1.01C8.7 6.45 8.5 5.25 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z" fill="currentColor"/></svg>
+              <div>
+                <p class="info-label">Phone (Call Ahead)</p>
+                <a href="tel:2104332822" class="phone-link">(210) 433-2822</a>
+              </div>
+            </div>
+
+            <div class="info-group">
+              <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" fill="currentColor"/></svg>
+              <div>
+                <p class="info-label">Hours</p>
+                <p class="hours-text"><strong>Saturday & Sunday:</strong> 7:00 AM – 1:00 PM <br><span class="hours-alert">(Or until we sell out!)</span></p>
+                <p class="hours-text"><strong>Mon – Fri:</strong> Closed</p>
+              </div>
+            </div>
+          </div>
+          <div class="location-map">
+            <iframe 
+              title="Map to Pepe's Barbacoa Bandera Rd"
+              src="https://maps.google.com/maps?q=1727%20Bandera%20Rd,%20San%20Antonio,%20TX%2078228&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+              loading="lazy" 
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Catering & Contact Section -->
+  <section class="catering-section" id="catering">
+    <div class="catering-container">
+      <div class="catering-grid">
+        
+        <div class="catering-info-panel">
+          <h2 class="section-title text-light">Connect for Catering</h2>
+          <p class="catering-pitch">Make your next gathering legendary. Whether you’re hosting a corporate tailgate, a graduation party, a family reunion, or a holiday dinner, Pepe's Barbacoa brings the ultimate flavor of South Texas to your table.</p>
+          <div class="catering-details-list">
+            <div class="detail-item">
+              <svg class="detail-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/></svg>
+              <span><strong>Bulk Meat Inquiries:</strong> Order barbacoa by the pound in bulk, complete with hot double-wrapped tortillas and house salsas.</span>
+            </div>
+            <div class="detail-item">
+              <svg class="detail-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/></svg>
+              <span><strong>Holiday Tamales:</strong> Reserve chicken or pork tamales by the dozen ahead of Thanksgiving and Christmas.</span>
+            </div>
+            <div class="detail-item">
+              <svg class="detail-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/></svg>
+              <span><strong>Custom Events:</strong> Tailored breakfast taco bars or specialty local menu spreads for groups of 15 to 200+ guests.</span>
+            </div>
+          </div>
+          <p class="catering-disclaimer">Submit your request using the form, and our family team will reach out within 24-48 hours. For urgent orders, please call our shops during weekend hours.</p>
+        </div>
+
+        <div class="catering-form-panel">
+          <div class="form-card">
+            <h3>Catering Inquiry Form</h3>
+            <p class="form-intro-text">Fill out your event details below to get a custom quote.</p>
+            
+            <form id="catering-form" novalidate>
+              <!-- Anti-Spam Honeypot Field -->
+              <div class="visually-hidden">
+                <label for="website_check">Leave this field blank</label>
+                <input type="text" id="website_check" name="website_check" tabindex="-1" autocomplete="off">
+              </div>
+
+              <!-- Full Name Field -->
+              <div class="form-group">
+                <label for="full-name">Full Name <span class="required" aria-hidden="true">*</span></label>
+                <span id="name-hint" class="field-hint">Enter your first and last name</span>
+                <input 
+                  type="text" 
+                  id="full-name" 
+                  name="full-name" 
+                  required 
+                  aria-describedby="name-hint"
+                  aria-errormessage="name-error"
+                  placeholder="e.g. John Doe"
+                >
+                <div id="name-error" class="error-msg" role="alert">
+                  <span aria-hidden="true">❌</span> Please enter your name.
+                </div>
+              </div>
+
+              <!-- Phone Number Field -->
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="required" aria-hidden="true">*</span></label>
+                <span id="phone-hint" class="field-hint">We'll use this to discuss menu options</span>
+                <input 
+                  type="tel" 
+                  id="phone" 
+                  name="phone" 
+                  required 
+                  pattern="[0-9]{10}|[0-9]{3}-[0-9]{3}-[0-9]{4}|\([0-9]{3}\)\s*[0-9]{3}-[0-9]{4}"
+                  autocomplete="tel"
+                  aria-describedby="phone-hint"
+                  aria-errormessage="phone-error"
+                  placeholder="e.g. (210) 555-0199"
+                >
+                <div id="phone-error" class="error-msg" role="alert">
+                  <span aria-hidden="true">❌</span> Please enter a valid 10-digit phone number.
+                </div>
+              </div>
+
+              <!-- Email Address Field -->
+              <div class="form-group">
+                <label for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
+                <span id="email-hint" class="field-hint">We'll send your custom catering quote here</span>
+                <input 
+                  type="email" 
+                  id="email" 
+                  name="email" 
+                  required 
+                  autocomplete="email"
+                  aria-describedby="email-hint"
+                  aria-errormessage="email-error"
+                  placeholder="e.g. you@example.com"
+                >
+                <div id="email-error" class="error-msg" role="alert">
+                  <span aria-hidden="true">❌</span> Please enter a valid email address.
+                </div>
+              </div>
+
+              <!-- Date of Event & Guest Count Grid -->
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="event-date">Event Date <span class="required" aria-hidden="true">*</span></label>
+                  <input 
+                    type="date" 
+                    id="event-date" 
+                    name="event-date" 
+                    required 
+                    aria-errormessage="date-error"
+                  >
+                  <div id="date-error" class="error-msg" role="alert">
+                    <span aria-hidden="true">❌</span> Choose a future date.
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="guests">Estimated Guests <span class="required" aria-hidden="true">*</span></label>
+                  <input 
+                    type="number" 
+                    id="guests" 
+                    name="guests" 
+                    required 
+                    min="10" 
+                    max="5000"
+                    placeholder="Min: 10"
+                    aria-errormessage="guests-error"
+                  >
+                  <div id="guests-error" class="error-msg" role="alert">
+                    <span aria-hidden="true">❌</span> Enter a number (minimum 10 guests).
+                  </div>
+                </div>
+              </div>
+
+              <!-- Menu Interest Dropdown -->
+              <div class="form-group">
+                <label for="menu-interest">Catering Interest <span class="required" aria-hidden="true">*</span></label>
+                <select id="menu-interest" name="menu-interest" required aria-errormessage="menu-interest-error">
+                  <option value="" disabled selected>Select menu focus...</option>
+                  <option value="bulk-barbacoa">Bulk Barbacoa & Tortillas</option>
+                  <option value="taco-bar">Complete Taco Bar Setup</option>
+                  <option value="tamales-bulk">Holiday Tamales in Bulk</option>
+                  <option value="custom">Custom Event Menu</option>
+                </select>
+                <div id="menu-interest-error" class="error-msg" role="alert">
+                  <span aria-hidden="true">❌</span> Please select a catering focus.
+                </div>
+              </div>
+
+              <!-- Message / Special Requests Textarea -->
+              <div class="form-group">
+                <label for="message">Special Requests or Notes</label>
+                <span id="message-hint" class="field-hint">Specify dietary needs, preferred location to pick up, or general questions.</span>
+                <textarea 
+                  id="message" 
+                  name="message" 
+                  rows="4" 
+                  maxlength="800"
+                  aria-describedby="message-hint"
+                  placeholder="Tell us more about your event..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-submit" id="submit-btn">Send Catering Request</button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Modal Popup -->
+  <div class="modal-backdrop" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc">
+    <div class="modal-card">
+      <div class="modal-icon-wrapper">
+        <svg class="modal-success-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/>
+        </svg>
+      </div>
+      <h3 id="modal-title">Request Sent Successfully!</h3>
+      <p id="modal-desc">Thank you for connecting with Pepe's Barbacoa. Our family team will review your catering details and call or email you within 24-48 hours to finalize your custom quote.</p>
+      <button class="btn btn-primary close-modal-btn" id="close-modal-btn">Back to Site</button>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-info">
+        <span class="footer-logo-text">PEPE'S BARBACOA</span>
+        <p class="footer-subtext">San Antonio's weekend breakfast tradition. Family-owned and operated since 1989.</p>
+      </div>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/p/Pepes-Barbacoa-100057075775241/" target="_blank" rel="noopener" aria-label="Visit Pepe's Barbacoa on Facebook" class="facebook-link">
+          <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1V12h3v3h-3v6.8c4.56-.93 8-4.96 8-9.8z" fill="currentColor"/>
+          </svg>
+          <span>Connect on Facebook</span>
+        </a>
+      </div>
+    </div>
+    <div class="footer-copyright">
+      <p>&copy; 2026 Pepe's Barbacoa. All Rights Reserved. Cash Only. Open Weekends.</p>
+    </div>
+  </footer>
+
+  <!-- JS Script -->
+  <script src="app.js"></script>
+</body>
+</html>
